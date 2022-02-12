@@ -38,15 +38,17 @@ J'ai posté un nouveau message pour GovanifY lui demandant si c'était des exten
 
 ## OpenKH
 
-## Recherche des MD5
-
 ## Comprendre le format HED
+
+## Recherche des MD5
 
 ## Comprendre le format PKG
 
 ## Patcher (repack PKG)
 
 ## Format SCD
+
+![image](https://user-images.githubusercontent.com/1321964/153729073-594a2dad-9e3a-4d32-b5cb-6aa08c6b9742.png)
 
 ## WAV ADPCM
 
