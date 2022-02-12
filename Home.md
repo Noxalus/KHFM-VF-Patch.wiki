@@ -42,14 +42,22 @@ J'ai posté un nouveau message pour GovanifY lui demandant si c'était des exten
 
 ## Recherche des MD5
 
+[Lien](https://docs.google.com/spreadsheets/d/1vGLI4VkkOh621eBuMYKcKPbXDXXAmU7N2udRuHTN4GI/edit#gid=0)
+
 ## Comprendre le format PKG
 
 ## Patcher (repack PKG)
 
 ## Format SCD
 
+[Lien](https://docs.google.com/spreadsheets/d/10eMBRFG1dAbAdOBqI38CY6TKn_c3_Hic7X83B73OJj8/edit#gid=0)
+
 ![image](https://user-images.githubusercontent.com/1321964/153729073-594a2dad-9e3a-4d32-b5cb-6aa08c6b9742.png)
 
 ## WAV ADPCM
+
+## Ordre des sons
+
+[Lien](https://docs.google.com/spreadsheets/d/1YuBxWBGwgQ845ZISUHFH-WeCFgvJIJsgpNhJx2_nnwM/edit#gid=0)
 
 ![image](https://user-images.githubusercontent.com/1321964/153467944-955aa8ee-bf5d-438a-b784-f14907cb8886.png)
