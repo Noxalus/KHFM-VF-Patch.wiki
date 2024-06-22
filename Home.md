@@ -1,1 +1,1 @@
-Rien ici.
+Rien ici, merci d'utiliser les liens sur la droite.
