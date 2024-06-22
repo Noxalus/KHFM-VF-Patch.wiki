@@ -6,7 +6,9 @@ Le patch fonctionne avec le Steam Deck, mais il y a quelques étapes à réalise
 4. Double cliquer sur le fichier `KHFM-VF-Patch.exe`, cela devrait l'exécuter en passant par Wine (si ce n'est pas le cas, vous pouvez lancer un terminal dans le dossier et taper la commande `wine KHFM-VF-Patch.exe`)
 5. Si c'est la première fois que vous lancez le patch, vous risquez d'avoir un message d'erreur car .NET n'est pas installé par défaut. Il vous proposera alors de l'installer, vous pouvez cliquer sur "Yes" ou bien le télécharger via [ce lien](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.6-windows-x86-installer).
 
+<p align="center">
 ![image](https://github.com/Noxalus/KHFM-VF-Patch/assets/1321964/a105bdae-e67a-448f-882c-dba3f63dc0e3)
+</p>
 
 6. Une fois .NET téléchargé, vous pouvez le lancer via Wine (en double cliquant sur le .exe ou bien en le faisant via un terminal).
 7. Quand l'installation de .NET est terminé, vous pouvez relancer le patch et suivre les instructions jusqu'au bout ! 🎉 
